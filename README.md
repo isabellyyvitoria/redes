@@ -2,34 +2,58 @@
 
 # Redes de Computadores
 
-**O que uma técnica em Redes de Computadores realmente constrói ao longo da formação?**
+**Portfólio da formação técnica de Isabelly Santos no SENAI.**
 
-[![Abrir documentação](https://img.shields.io/badge/Abrir_documentação-123B7A?style=for-the-badge)](https://isabellyyvitoria.github.io/redes/)
+[![Abrir portfólio](https://img.shields.io/badge/Abrir_portfólio-123B7A?style=for-the-badge)](https://isabellyyvitoria.github.io/redes/)
 
 </div>
 
-Esta é a documentação dos projetos e entregas da minha formação em Redes de Computadores no SENAI, organizada do primeiro ao quarto semestre. Cada item conta o que foi feito e o que aprendi, com registros limpos e legíveis no celular.
+## 01. Objetivo
 
-No final ficam as certificações e os certificados complementares, separados dos projetos para encontrar sem precisar adivinhar onde estão.
+Documentar, em um só lugar, os projetos e entregas dos quatro semestres da formação técnica em Redes de Computadores, seguidos das certificações, badges verificáveis e certificados complementares. Cada projeto apresenta objetivo, o que foi realizado, ferramentas utilizadas e aprendizado, em primeira pessoa quando o relato é de aula.
 
-## O que tem aqui
+## 02. Conteúdo por semestre
 
 - **Primeiro semestre:** base de projeto, Linux e trabalho em equipe.
 - **Segundo semestre:** roteamento, infraestrutura física e serviços de rede.
 - **Terceiro semestre:** nuvem, infraestrutura como código e firewall.
-- **Quarto semestre:** segurança de perímetro, NAT e cibersegurança prática.
-- **Certificações:** destaques de Cisco, Fortinet, AWS e SENAI, com badges verificáveis no Credly.
-- **Certificados complementares:** formação complementar concluída no SENAI.
+- **Quarto semestre:** segurança de perímetro, NAT e cibersegurança prática em ambiente controlado de laboratório.
+- **Certificações:** 10 certificações em destaque de Cisco, Fortinet, AWS e SENAI, com 8 badges verificáveis no Credly.
+- **Certificados complementares:** 8 certificados complementares do SENAI, em seção própria.
 
-## Tecnologias
+No total, o índice da página apresenta 17 projetos nos quatro semestres, 10 certificações com 8 badges verificáveis e 8 certificados complementares.
 
-<div align="center">
+## 03. Funcionalidades
 
-<img height="20" src="https://img.shields.io/badge/HTML-123B7A?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img height="20" src="https://img.shields.io/badge/CSS-123B7A?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-<img height="20" src="https://img.shields.io/badge/JavaScript-123B7A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+- Índice clicável com contagem de projetos, certificações e certificados.
+- Navegação por semestre com menu fixo.
+- Imagens junto das informações de cada projeto, com ampliação por toque, teclado, zoom, arraste e pinça.
+- Badges do Credly clicáveis para verificação individual.
+- Layout responsivo para celular, tablet e computador.
 
-</div>
+## 04. Tecnologias do site
+
+| Tecnologia | Aplicação |
+|---|---|
+| HTML | Estrutura da página |
+| CSS | Apresentação visual e responsividade |
+| JavaScript | Navegação por âncoras e ampliação de imagens |
+| Git | Controle de versão |
+| GitHub | Organização do código |
+
+## 05. Estrutura
+
+```text
+redes/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## 06. Acesse
+
+Portfólio publicado: https://isabellyyvitoria.github.io/redes/
 
 ---
 

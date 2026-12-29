@@ -219,3 +219,6 @@ footer a{display:inline-flex;align-items:center;min-height:36px;font-weight:600}
   .barra button{padding:10px 14px;font-size:14.5px;white-space:nowrap}
   body{padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 76px)}
 }
+
+/* Acessibilidade: foco visível ao navegar por teclado */
+.shot:focus-visible, a:focus-visible, button:focus-visible{outline:3px solid #1D6FD1;outline-offset:3px;border-radius:8px}

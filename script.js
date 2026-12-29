@@ -122,7 +122,7 @@
   var lbPalco = document.getElementById('lb-palco');
   var lbNivel = document.getElementById('lb-nivel');
   var lbInteiro = document.getElementById('lb-inteiro');
-  var escala = 1, tx = 0, ty = 0, srcRecorte = '', srcInteiro = '', vendoInteiro = false;
+  var ultimoFoco=null; var escala = 1, tx = 0, ty = 0, srcRecorte = '', srcInteiro = '', vendoInteiro = false;
 
   function aplicar(){
     lbImg.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + escala + ')';
@@ -152,7 +152,7 @@
   lbImg.addEventListener('load', aplicar);
 
   document.querySelectorAll('.shot').forEach(function(shot){
-    shot.addEventListener('click', function(){
+    shot.setAttribute('tabindex','0'); shot.setAttribute('role','button'); shot.setAttribute('aria-label','Ampliar imagem: '+(shot.querySelector('img').alt||'print do projeto')); shot.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();shot.click();}}); shot.addEventListener('click', function(){ ultimoFoco=shot;
       var img = shot.querySelector('img');
       srcRecorte = img.src;
       srcInteiro = img.dataset.inteiro || '';
@@ -162,7 +162,7 @@
       lbInteiro.hidden = !srcInteiro;
       lbInteiro.textContent = 'Ver imagem inteira';
       resetZoom();
-      lb.classList.add('aberto');
+      lb.classList.add('aberto'); document.getElementById('lb-fechar').focus();
       /* print de texto abre já ampliado num tamanho legível, começando pelo canto superior esquerdo */
       if (!img.classList.contains('foto') && lbImg.naturalWidth){
         var palco = lbPalco.getBoundingClientRect();
@@ -180,6 +180,7 @@
   function fecharLb(){
     lb.classList.remove('aberto');
     document.body.style.overflow = '';
+    if(ultimoFoco) ultimoFoco.focus();
   }
   document.getElementById('lb-fechar').addEventListener('click', fecharLb);
   document.getElementById('lb-mais').addEventListener('click', function(){ zoomPara(escala * 1.5); });
@@ -193,6 +194,7 @@
   document.addEventListener('keydown', function(e){
     if (!lb.classList.contains('aberto')) return;
     if (e.key === 'Escape') fecharLb();
+    if (e.key === 'Tab'){ var f=lb.querySelectorAll('button:not([hidden])'); if(f.length){ var primeiro=f[0], ultimo=f[f.length-1]; if(e.shiftKey && document.activeElement===primeiro){e.preventDefault();ultimo.focus();} else if(!e.shiftKey && document.activeElement===ultimo){e.preventDefault();primeiro.focus();} } }
     if (e.key === '+' || e.key === '=') zoomPara(escala * 1.5);
     if (e.key === '-') zoomPara(escala / 1.5);
   });

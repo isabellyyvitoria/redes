@@ -41,6 +41,18 @@ button{min-height:40px;font:inherit;cursor:pointer}
 .top p{max-width:62ch;margin:10px 0 0}
 .rule{height:4px;width:72px;background:var(--blue);border-radius:4px;margin:22px 0 0}
 
+
+/* índice no topo */
+.indice{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 6px}
+.indice a{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px;min-height:44px}
+.indice a:hover{border-color:var(--blue)}
+.indice .indice-titulo{display:block;font-family:Archivo,system-ui,sans-serif;font-weight:800;
+  color:var(--ink);font-size:17px;line-height:1.3}
+.indice .indice-conta{display:block;color:var(--muted);font-size:14px;line-height:1.5;margin-top:6px}
+.indice .indice-conta b{color:var(--blue)}
+@media(max-width:640px){.indice{grid-template-columns:1fr;gap:10px}.indice a{padding:16px}}
+
 /* navegação */
 nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 12px;
   display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
@@ -226,14 +238,21 @@ footer a{display:inline-flex;align-items:center;min-height:36px;font-weight:600}
     <span class="badge"><i></i>Redes de Computadores · SENAI</span>
     <h1>Projetos da minha formação em Redes de Computadores</h1>
     <p class="quem">Sou Isabelly Santos, técnica em Redes de Computadores e fundadora do TIABC Vagas.</p>
-    <p>Esta página reúne projetos e entregas selecionados da minha formação no SENAI, organizados por semestre. O objetivo é apresentar o conteúdo estudado, as práticas realizadas e a evolução ao longo da formação.</p>
+    <p>Esta página reúne projetos e entregas selecionados da minha formação no SENAI, organizados por semestre, seguidos das minhas certificações e badges verificáveis e dos certificados complementares. O objetivo é apresentar o conteúdo estudado, as práticas realizadas e a evolução ao longo da formação.</p>
     <p>Cada imagem aparece junto das informações do projeto — toque nela para ampliar. Nos projetos em texto, conto em primeira pessoa o que fiz e aprendi na aula.</p>
     <div class="rule"></div>
   </header>
 
+
+  <nav class="indice" aria-label="Índice da página">
+    <a href="#s1"><span class="indice-titulo">Projetos dos semestres</span><span class="indice-conta"><b>17 projetos</b> nos 4 semestres da formação</span></a>
+    <a href="#certificacoes"><span class="indice-titulo">Certificações e badges</span><span class="indice-conta"><b>10 certificações</b> · 8 badges verificáveis no Credly</span></a>
+    <a href="#complementares"><span class="indice-titulo">Certificados complementares</span><span class="indice-conta"><b>8 certificados</b> complementares do SENAI</span></a>
+  </nav>
+
   <nav class="chips" aria-label="Semestres">
     <a href="#s1">1º semestre</a><a href="#s2">2º semestre</a><a href="#s3">3º semestre</a>
-    <a href="#s4">4º semestre</a><a href="#certificacoes">Certificações</a>
+    <a href="#s4">4º semestre</a><a href="#certificacoes">Certificações e badges</a><a href="#complementares">Complementares</a>
   </nav>
 
   <!-- 1º SEMESTRE -->
@@ -587,6 +606,12 @@ A VM privada sai para a Internet sem ficar exposta direto nela.</pre></div>
       </div>
     </div>
 
+  </section>
+
+  <!-- CERTIFICADOS COMPLEMENTARES -->
+  <section id="complementares">
+    <div class="sec-head"><span class="num">06</span><h2>Certificados complementares</h2></div>
+    <p class="sec-sub">Oito certificados complementares concluídos no SENAI, separados das certificações principais.</p>
     <div class="cert-complementar">
       <h3>Formação complementar</h3>
       <p>Certificações complementares concluídas no SENAI.</p>
